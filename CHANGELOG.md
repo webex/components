@@ -1,3 +1,11 @@
+## [1.277.2](https://github.com/webex/components/compare/v1.277.1...v1.277.2) (2026-12-06)
+
+
+### Bug Fixes
+
+* **release:** retry Components npm trusted publishing ([#865](https://github.com/webex/components/issues/865)) ([8ce6c7e](https://github.com/webex/components/commit/8ce6c7e55a9ab3ce0ceaf596eb0dd37fcd2ae876))
+* **release:** verify Components npm trusted publishing ([#864](https://github.com/webex/components/issues/864)) ([bde9db3](https://github.com/webex/components/commit/bde9db372cc38aee7107bfca40b1f827f14af24c))
+
 ## [1.277.1](https://github.com/webex/components/compare/v1.277.0...v1.277.1) (2025-05-07)
 
 
